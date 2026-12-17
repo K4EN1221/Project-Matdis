@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Proyek kelompok: klasifikasi makanan sehat dan junk food menggunakan Python dan konsep matematika diskrit." />
+    <meta name="theme-color" content="#f2f0e8" />
+    <title>Klasifikasi Makanan — Proyek Kelompok 2</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true"><span id="reading-progress"></span></div>
+    <header class="site-header">
+      <a class="wordmark" href="#atas" aria-label="Kembali ke atas">FOOD<span>.</span></a>
+      <p class="course-label">PROYEK KELOMPOK 2 <i>/</i> MATEMATIKA DISKRIT</p>
+      <nav class="site-nav" aria-label="Navigasi materi">
+        <a href="#dasar">Data</a>
+        <a href="#alur">Klasifikasi</a>
+        <a href="#fungsi">Fungsi</a>
+        <a href="#contoh">Contoh</a>
+        <a href="#proyek">Proyek</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero page-width" id="atas">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> PROYEK MATEMATIKA DISKRIT</p>
+          <h1>Klasifikasi<br /><em>makanan.</em></h1>
+          <p class="hero-description">Program sederhana untuk mengenali kategori makanan berdasarkan daftar makanan sehat dan junk food.</p>
+          <a class="start-link" href="#dasar"><span>Lihat cara kerja program</span><span aria-hidden="true">↓</span></a>
+          <p class="byline">DISUSUN OLEH <strong>KELOMPOK 2</strong> <span>·</span> MATEMATIKA DISKRIT</p>
+        </div>
+        <div class="hero-code" aria-label="Contoh program Python">
+          <div class="code-top"><span><i></i><i></i><i></i></span><span>klasifikasi.py</span><span>PYTHON 3</span></div>
+          <pre><code><span class="line-no">1</span> <span class="kw">def</span> <span class="fn">klasifikasi</span>(makanan):
+<span class="line-no">2</span>     <span class="kw">if</span> makanan <span class="kw">in</span> makanan_sehat:
+<span class="line-no">3</span>         <span class="kw">return</span> <span class="str">"Healthy Food"</span>
+<span class="line-no">4</span>     <span class="kw">return</span> <span class="str">"Junk Food / Tidak terdaftar"</span></code></pre>
+          <p class="code-output"><span>CONTOH HASIL</span> apel → Healthy Food</p>
+          <span class="hero-code-index">01 — PROGRAM PERTAMA</span>
+        </div>
+        <div class="hero-bottom-note"><span>CATATAN BELAJAR</span><span>GULIR UNTUK MENJELAJAH ↓</span></div>
+      </section>
+
+      <section class="intro section page-width" id="ringkas">
+        <div class="section-meta"><span>00 / GAMBARAN UMUM</span><span>STUDI KASUS</span></div>
+        <div class="intro-grid">
+          <h2>Apa itu <em>klasifikasi makanan?</em></h2>
+          <div class="intro-copy">
+            <p class="lead">Klasifikasi makanan adalah proses mengelompokkan makanan ke dalam kategori tertentu, yaitu makanan sehat dan junk food.</p>
+            <p>Dalam proyek ini, pengguna memasukkan nama makanan. Program kemudian memeriksa data yang sudah disiapkan dan menampilkan kategori yang sesuai.</p>
+          </div>
+        </div>
+        <div class="principles">
+          <article><span>01</span><h3>Input sederhana</h3><p>Pengguna cukup memasukkan nama makanan yang ingin diperiksa.</p></article>
+          <article><span>02</span><h3>Pengelompokan data</h3><p>Data makanan disimpan dalam himpunan berdasarkan kategorinya.</p></article>
+          <article><span>03</span><h3>Hasil cepat</h3><p>Program menampilkan kategori berdasarkan data yang tersedia.</p></article>
+        </div>
+      </section>
+
+      <section class="section page-width" id="dasar">
+        <div class="section-meta"><span>01 / DATA MAKANAN</span><span>HIMPUNAN</span></div>
+        <div class="lesson-grid">
+          <div class="lesson-copy">
+            <h2>Mengenali<br /><em>data makanan.</em></h2>
+            <p>Program menggunakan variabel dan himpunan (set) untuk menyimpan daftar makanan sehat serta junk food. Himpunan membantu proses pengecekan keanggotaan data.</p>
+            <ul class="concept-list">
+              <li><code>str</code><span>nama makanan, misalnya <code>"apel"</code></span></li>
+              <li><code>set</code><span>kumpulan makanan dalam satu kategori</span></li>
+              <li><code>in</code><span>memeriksa apakah makanan ada di dalam himpunan</span></li>
+            </ul>
+          </div>
+          <div class="code-card">
+            <div class="code-top"><span><i></i><i></i><i></i></span><span>data_makanan.py</span><span>01</span></div>
+            <pre><code><span class="line-no">1</span> makanan_sehat = {<span class="str">"apel"</span>, <span class="str">"pisang"</span>, <span class="str">"ikan"</span>}
+<span class="line-no">2</span> junk_food = {<span class="str">"burger"</span>, <span class="str">"pizza"</span>, <span class="str">"donat"</span>}
+<span class="line-no">3</span> makanan = <span class="str">"apel"</span>
+<span class="line-no">4</span>
+<span class="line-no">5</span> <span class="fn">print</span>(makanan <span class="kw">in</span> makanan_sehat)
+<span class="line-no">6</span> <span class="cm"># True</span></code></pre>
+            <p class="code-caption">Dua <code>set</code> menyimpan kelompok makanan yang berbeda.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tinted" id="alur">
+        <div class="page-width">
+          <div class="section-meta"><span>02 / PROSES KLASIFIKASI</span><span>PERCABANGAN</span></div>
+          <div class="lesson-grid">
+            <div class="lesson-copy">
+              <h2>Tentukan<br /><em>kategori makanan.</em></h2>
+              <p>Percabangan <code>if</code> dan <code>else</code> menentukan hasil berdasarkan keberadaan nama makanan di dalam himpunan sehat atau junk food.</p>
+              <div class="mini-explanation"><span class="orange-arrow">↳</span><p><strong>Perhatikan kondisi.</strong> Program memeriksa kategori makanan secara berurutan sebelum menentukan hasil.</p></div>
+            </div>
+            <div class="code-card">
+              <div class="code-top"><span><i></i><i></i><i></i></span><span>proses.py</span><span>02</span></div>
+              <pre><code><span class="line-no">1</span> makanan = <span class="str">"burger"</span>
+<span class="line-no">2</span>
+<span class="line-no">3</span> <span class="kw">if</span> makanan <span class="kw">in</span> makanan_sehat:
+<span class="line-no">4</span>     <span class="fn">print</span>(<span class="str">"Healthy Food"</span>)
+<span class="line-no">5</span> <span class="kw">elif</span> makanan <span class="kw">in</span> junk_food:
+<span class="line-no">6</span>     <span class="fn">print</span>(<span class="str">"Junk Food"</span>)
+<span class="line-no">7</span> <span class="kw">else</span>:
+<span class="line-no">8</span>     <span class="fn">print</span>(<span class="str">"Other Food"</span>)</code></pre>
+              <p class="code-caption">Burger terdaftar dalam himpunan <code>junk_food</code>, sehingga hasilnya “Junk Food”.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section page-width" id="fungsi">
+        <div class="section-meta"><span>03 / FUNGSI</span><span>PROSES KLASIFIKASI</span></div>
+        <div class="function-feature">
+          <div class="lesson-copy">
+            <h2>Satu proses,<br /><em>satu fungsi.</em></h2>
+            <p>Fungsi klasifikasi menerima nama makanan sebagai input, memeriksa himpunan, lalu mengembalikan kategori makanan sebagai output.</p>
+            <div class="function-parts"><span><b>def</b> membuat fungsi</span><span><b>return</b> mengirim hasil</span><span><b>makanan</b> input fungsi</span></div>
+          </div>
+          <div class="code-card">
+            <div class="code-top"><span><i></i><i></i><i></i></span><span>klasifikasi.py</span><span>03</span></div>
+            <pre><code><span class="line-no">1</span> <span class="kw">def</span> <span class="fn">klasifikasi</span>(makanan):
+<span class="line-no">2</span>     <span class="kw">if</span> makanan <span class="kw">in</span> makanan_sehat:
+<span class="line-no">3</span>         <span class="kw">return</span> <span class="str">"Healthy Food"</span>
+<span class="line-no">4</span>     <span class="kw">elif</span> makanan <span class="kw">in</span> junk_food:
+<span class="line-no">5</span>         <span class="kw">return</span> <span class="str">"Junk Food"</span>
+<span class="line-no">6</span>     <span class="kw">return</span> <span class="str">"Other Food"</span></code></pre>
+            <p class="code-caption">Fungsi dapat digunakan berulang kali untuk memeriksa nama makanan yang berbeda.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="example-section" id="contoh">
+        <div class="page-width">
+          <div class="section-meta"><span>04 / CONTOH UTUH</span><span>KLASIFIKASI MAKANAN</span></div>
+          <div class="example-heading">
+            <h2>Gabungkan<br /><em>semua konsep.</em></h2>
+            <p>Himpunan, fungsi, input, dan percabangan bekerja bersama untuk mengelompokkan makanan.</p>
+          </div>
+          <div class="example-grid">
+            <div class="code-card code-large">
+              <div class="code-top"><span><i></i><i></i><i></i></span><span>program_makanan.py</span><span>05</span></div>
+              <pre><code><span class="line-no">1</span> makanan_sehat = {<span class="str">"apel"</span>, <span class="str">"pisang"</span>, <span class="str">"ikan"</span>}
+<span class="line-no">2</span> junk_food = {<span class="str">"burger"</span>, <span class="str">"pizza"</span>, <span class="str">"donat"</span>}
+<span class="line-no">3</span>
+<span class="line-no">4</span> <span class="kw">def</span> <span class="fn">klasifikasi</span>(makanan):
+<span class="line-no">5</span>     <span class="kw">if</span> makanan <span class="kw">in</span> makanan_sehat: <span class="kw">return</span> <span class="str">"Healthy Food"</span>
+<span class="line-no">6</span>     <span class="kw">elif</span> makanan <span class="kw">in</span> junk_food: <span class="kw">return</span> <span class="str">"Junk Food"</span>
+<span class="line-no">7</span>     <span class="kw">return</span> <span class="str">"Other Food"</span>
+<span class="line-no">8</span>
+<span class="line-no">9</span> print(klasifikasi(<span class="str">"pizza"</span>))</code></pre>
+            </div>
+            <aside class="example-notes">
+              <div><span>01</span><p><code>makanan_sehat</code> dan <code>junk_food</code> adalah himpunan data makanan.</p></div>
+              <div><span>02</span><p>Fungsi <code>klasifikasi()</code> memeriksa nama makanan menggunakan percabangan.</p></div>
+              <div><span>03</span><p>Input <code>pizza</code> menghasilkan kategori <strong>Junk Food</strong>.</p></div>
+              <div class="output-box"><span>OUTPUT</span><code>Junk Food</code></div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-section" id="proyek">
+        <div class="page-width">
+          <div class="section-meta"><span>05 / PROYEK KELOMPOK</span><span>KLASIFIKASI MAKANAN</span></div>
+          <div class="project-heading">
+            <h2>Dari masalah<br />menjadi <em>solusi.</em></h2>
+            <p>Program ini membantu pengguna mengetahui kategori makanan berdasarkan daftar data yang telah disusun oleh kelompok.</p>
+          </div>
+          <div class="project-board">
+            <div class="project-demo">
+              <div class="demo-toolbar"><span><i></i><i></i><i></i></span><span>klasifikasi_makanan.py</span><span>PROJECT</span></div>
+              <div class="demo-screen">
+                <span>DEMO PROGRAM</span>
+                <strong>KLASIFIKASI MAKANAN</strong>
+                <small>Masukkan nama makanan untuk melihat kategori hasil klasifikasi.</small>
+              </div>
+              <div class="demo-terminal">
+                <span>JALANKAN PROGRAM</span>
+                <code>$ python klasifikasi_makanan.py</code>
+                <code class="terminal-output">&gt; pizza → Junk Food</code>
+              </div>
+            </div>
+            <div class="project-details">
+              <p class="project-label">STUDI KASUS <span>·</span> PYTHON</p>
+              <h3>Klasifikasi Makanan</h3>
+              <p class="project-summary">Program untuk mengelompokkan makanan menjadi Healthy Food, Junk Food, atau Other Food berdasarkan data yang tersimpan.</p>
+              <dl>
+                <div><dt>MASALAH</dt><dd>Pengguna membutuhkan cara sederhana untuk mengenali kategori makanan.</dd></div>
+                <div><dt>SOLUSI</dt><dd>Program memeriksa nama makanan pada himpunan makanan sehat dan junk food.</dd></div>
+                <div><dt>KONSEP DISKRIT</dt><dd>Himpunan, keanggotaan himpunan, fungsi, dan percabangan Python.</dd></div>
+              </dl>
+              <p class="project-footnote">Klasifikasi mengikuti data yang dimasukkan ke dalam program dan dapat dikembangkan lagi.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap-up page-width" id="tim">
+        <div class="section-meta"><span>06 / PENUTUP</span><span>RANGKUMAN &amp; TIM</span></div>
+        <div class="wrap-up-grid">
+          <div>
+            <h2>Kenali data.<br /><em>Tentukan kategori.</em></h2>
+            <p>Proyek ini menerapkan konsep himpunan untuk menyimpan data makanan, keanggotaan himpunan untuk memeriksa data, serta fungsi dan percabangan untuk menghasilkan klasifikasi.</p>
+            <a class="resource-link" href="https://docs.python.org/3/tutorial/" target="_blank" rel="noreferrer">Dokumentasi resmi Python <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="team-card">
+            <p class="team-label">DIPRESENTASIKAN OLEH</p>
+            <h3>KELOMPOK 2</h3>
+            <ol>
+              <li><span>01</span>Thoriq Ahmad Ziyad Syafiu. NIM: 260306050</li>
+              <li><span>02</span>Muhammad Fiqri Abdi Rukmansyah. NIM: 260306029</li>
+              <li><span>03</span>Baiq Siti Hawa Indriyani. NIM: 260306053</li>
+              <li><span>04</span>Abyastha Aqila Pranaja. NIM: 260306023</li>
+            </ol>
+            <p class="team-course">MATEMATIKA DISKRIT <span>·</span> KELOMPOK 2</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer page-width">
+      <a class="wordmark" href="#atas">FOOD<span>.</span></a>
+      <span>KLASIFIKASI MAKANAN <span class="footer-divider">/</span> <span id="year">2026</span></span>
+      <a href="#atas">KEMBALI KE ATAS ↑</a>
+    </footer>
+  </body>
+</html>
